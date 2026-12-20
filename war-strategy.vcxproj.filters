@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Archivos de origen">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Archivos de recursos">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Menu">
+      <UniqueIdentifier>{4623eb1a-b9d4-4c80-a211-63a5b7a56029}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de origen\Otroscpp">
+      <UniqueIdentifier>{48fd2538-f9c5-4822-afb3-09cd03262f6d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de encabezado\Lore">
+      <UniqueIdentifier>{3f19cb44-fa7f-4f3e-8d12-fe549cdd76cb}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="formMain.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="Elegir_escenario.cpp">
+      <Filter>Archivos de origen\Otroscpp</Filter>
+    </ClCompile>
+    <ClCompile Include="Creditos.cpp">
+      <Filter>Archivos de origen\Otroscpp</Filter>
+    </ClCompile>
+    <ClCompile Include="LoreViewer.cpp">
+      <Filter>Archivos de origen\Otroscpp</Filter>
+    </ClCompile>
+    <ClCompile Include="Principal_Menu.cpp">
+      <Filter>Archivos de origen\Otroscpp</Filter>
+    </ClCompile>
+    <ClCompile Include="Opciones.cpp">
+      <Filter>Archivos de origen\Otroscpp</Filter>
+    </ClCompile>
+    <ClCompile Include="FrmScores.cpp">
+      <Filter>Archivos de origen\Otroscpp</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="formMain.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="LoreViewer.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="Casilla.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="Tablero.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="Entidades.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="Militar.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="Principal_Menu.h">
+      <Filter>Archivos de encabezado\Menu</Filter>
+    </ClInclude>
+    <ClInclude Include="Elegir_escenario.h">
+      <Filter>Archivos de encabezado\Menu</Filter>
+    </ClInclude>
+    <ClInclude Include="Creditos.h">
+      <Filter>Archivos de encabezado\Menu</Filter>
+    </ClInclude>
+    <ClInclude Include="Opciones.h">
+      <Filter>Archivos de encabezado\Menu</Filter>
+    </ClInclude>
+    <ClInclude Include="LoreEvent.h">
+      <Filter>Archivos de encabezado\Lore</Filter>
+    </ClInclude>
+    <ClInclude Include="loreManager.h">
+      <Filter>Archivos de encabezado\Lore</Filter>
+    </ClInclude>
+    <ClInclude Include="FrmScores.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="audioManager.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
